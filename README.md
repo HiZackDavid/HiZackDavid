@@ -159,4 +159,4 @@ Want to know more about me? [Connect with me on LinkedIn](https://www.linkedin.c
 
 ---
 
-_Last updated: November 30, 2026_
+_Last updated: December 2, 2026_
